@@ -1,0 +1,1 @@
+"""MedDataHub backend application package."""
